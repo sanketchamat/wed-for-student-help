@@ -1,0 +1,32 @@
+
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+    char student[50];
+    char teacher[50];
+    char complaint[200];
+
+    printf("===== STUDENT HARASSMENT REPORT =====\n");
+
+    printf("Enter student name: ");
+    fgets(student, sizeof(student), stdin);
+
+    printf("Enter teacher name: ");
+    fgets(teacher, sizeof(teacher), stdin);
+
+    printf("Describe the problem: ");
+    fgets(complaint, sizeof(complaint), stdin);
+
+    printf("\n===== COMPLAINT DETAILS =====\n");
+
+    printf("Student Name: %s", student);
+    printf("Teacher Name: %s", teacher);
+    printf("Complaint: %s", complaint);
+
+    printf("\nYour complaint has been recorded.\n");
+    printf("Please contact your principal, counselor,");
+    printf(" or a trusted adult for support.\n");
+
+    return 0;
+}

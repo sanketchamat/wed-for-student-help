@@ -26,7 +26,7 @@ int main() {
 
     printf("\nYour complaint has been recorded.\n");
     printf("Please contact your principal, counselor,");
-    printf(" or a trusted adult for support.\n");
+    printf(" or a trusted adult for support.\n");//thank you
 
     return 0;
 }
